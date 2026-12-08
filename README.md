@@ -36,10 +36,10 @@ python filename.py
 Replace filename .py with the program you want to execute.
 
 ## program Explantions
-1. Mini Calculator
-performs addition,subtraction,multiplication,and division using operators and cnditional statements.
+### 1. Mini Calculator
+performs basic arithmetic operations such as addition, subtraction, multiplication, and division using operators and conditional statements.
 
-2. Palindrome Checker
+### 2. Palindrome Checker
 uses a function and string slicing to check whether a word reads the same forward and backword
 
 ## Author
