@@ -11,6 +11,7 @@ learn python fundamentals and develop beginner-level working programs.
 ## Topics Covered
 - Variables and data types
 - Type Conversion
+- Operators
 - Conditional Statements
 - Loops
 - Functions
